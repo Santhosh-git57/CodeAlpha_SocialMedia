@@ -111,24 +111,15 @@ Social Media Platform/
 +-- README.md
 ```
 
-## 8. Screenshots / Output Placeholders
-- Login Page Screenshot: `[Add screenshot here]`
-- Register Page Screenshot: `[Add screenshot here]`
-- Feed Page Screenshot: `[Add screenshot here]`
-- Profile Page Screenshot: `[Add screenshot here]`
-
-## 9. Output Explanation
+## 8. Output Explanation
 When the project runs, users can create an account and log in securely. After login, they can create posts with optional images, view all posts in the feed, like and comment on posts, and follow/unfollow other users. In the profile page, users can update bio, upload or delete profile photo, and manage their own posts (edit/delete). This gives a complete mini social media experience.
 
-## 10. Challenges Faced
+## 9. Challenges Faced
 - Handling multiple API flows (auth, posts, users) and keeping frontend/backend routes aligned.
 - Managing image upload and update logic for both profile pictures and post images.
 - Fixing request/response errors in frontend when backend returned non-JSON responses.
 
-## 11. Future Improvements
-- Add search for users and posts.
-- Add notification system for likes/comments/follows.
-- Add pagination for feed.
-
-## 12. Conclusion
+## 10. Conclusion
 This project gave me solid hands-on full-stack practice, and thank you CodeAlpha for the learning opportunity.
+
+
